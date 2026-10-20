@@ -7,22 +7,18 @@
 <meta name="keywords" content="石头集团, SHITOU, 石头集团有限责任公司" />
 <meta name="author" content="石头集团有限责任公司" />
 <title>SHITOU</title>
-
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-
 <style>
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
-
 html {
   scroll-behavior: smooth;
 }
-
 body {
   font-family: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
   background: #ffffff;
@@ -32,24 +28,20 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
-
 a {
   color: inherit;
   text-decoration: none;
 }
-
 img {
   max-width: 100%;
   display: block;
 }
-
 .container {
   width: 100%;
   max-width: 1280px;
   margin: 0 auto;
   padding: 0 48px;
 }
-
 /* ===============================
    顶部导航
 ================================ */
@@ -64,27 +56,23 @@ img {
   -webkit-backdrop-filter: blur(20px);
   border-bottom: 1px solid rgba(0, 0, 0, 0.08);
 }
-
 .nav {
   height: 52px;
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
-
 .logo {
   font-size: 19px;
   font-weight: 700;
   letter-spacing: 1px;
   color: #000000;
 }
-
 .nav-menu {
   display: flex;
   align-items: center;
   gap: 32px;
 }
-
 .nav-menu a {
   font-size: 14px;
   color: #111111;
@@ -92,12 +80,10 @@ img {
   transition: opacity 0.25s ease;
   cursor: pointer;
 }
-
 .nav-menu a:hover,
 .nav-menu a.active {
   opacity: 1;
 }
-
 /* ===============================
    页面切换
 ================================ */
@@ -106,18 +92,15 @@ img {
   padding-top: 110px;
   padding-bottom: 80px;
 }
-
 .page.active {
   display: block;
 }
-
 /* ===============================
    通用区块
 ================================ */
 .section-block {
   padding: 56px 0;
 }
-
 .label {
   font-size: 13px;
   font-weight: 600;
@@ -126,7 +109,6 @@ img {
   color: #6e6e73;
   margin-bottom: 16px;
 }
-
 .title {
   font-size: clamp(42px, 5vw, 64px);
   font-weight: 700;
@@ -135,7 +117,6 @@ img {
   color: #000000;
   margin-bottom: 22px;
 }
-
 .subtitle {
   font-size: clamp(19px, 1.6vw, 22px);
   font-weight: 400;
@@ -143,14 +124,12 @@ img {
   line-height: 1.45;
   margin-bottom: 24px;
 }
-
 .desc {
   font-size: 16px;
   color: #424245;
   line-height: 1.75;
   max-width: 780px;
 }
-
 h3 {
   font-size: 24px;
   font-weight: 600;
@@ -158,14 +137,12 @@ h3 {
   letter-spacing: -0.01em;
   color:#000;
 }
-
 h4 {
   font-size: 18px;
   font-weight: 600;
   margin-bottom: 12px;
   color:#000;
 }
-
 /* ===============================
    黑白按钮
 ================================ */
@@ -175,7 +152,6 @@ h4 {
   margin-top: 32px;
   flex-wrap: wrap;
 }
-
 .btn {
   display: inline-flex;
   align-items: center;
@@ -188,28 +164,23 @@ h4 {
   border: 1px solid transparent;
   cursor: pointer;
 }
-
 .btn-black {
   background: #000000;
   color: #ffffff;
 }
-
 .btn-black:hover {
   background: #222222;
 }
-
 .btn-white {
   background: #ffffff;
   color: #000000;
   border-color: #000000;
 }
-
 .btn-white:hover {
   background: #f5f5f7;
 }
-
 /* ===============================
-   通用卡片样式（所有板块统一按钮卡片，管理团队除外）
+   通用卡片样式
 ================================ */
 .card-grid {
   margin-top: 40px;
@@ -217,7 +188,6 @@ h4 {
   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
   gap:24px;
 }
-
 .card-item {
   background: #f5f5f7;
   border: 1px solid rgba(0, 0, 0, 0.06);
@@ -229,18 +199,62 @@ h4 {
   transform: translateY(-4px);
   box-shadow: 0 10px 30px rgba(0,0,0,0.08);
 }
-
 .card-item h4 {
   margin-bottom: 12px;
   color:#000;
 }
-
 .card-item p {
   font-size: 15px;
   color: #424245;
   line-height: 1.7;
+  margin-bottom:24px;
 }
-
+/* ===============================
+   弹窗 - Apple毛玻璃
+================================ */
+.modal-mask {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index:9999;
+  padding:20px;
+}
+.modal-mask.show{
+  display:flex;
+}
+.modal-box{
+  background: rgba(255,255,255,0.82);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius:24px;
+  padding:32px;
+  max-width:440px;
+  width:100%;
+  border:1px solid rgba(0,0,0,0.08);
+}
+.modal-box p{
+  font-size:16px;
+  color:#1d1d1f;
+  line-height:1.6;
+  margin-bottom:24px;
+}
+.modal-box a.link-blue{
+  color:#0066cc;
+  text-decoration:underline;
+  font-size:16px;
+  cursor:pointer;
+}
+.modal-box a.link-blue:hover{
+  color:#004499;
+}
+.modal-close{
+  margin-top:24px;
+}
 /* ===============================
    首页
 ================================ */
@@ -248,29 +262,24 @@ h4 {
   padding: 60px 0 80px;
   text-align: left;
 }
-
 .home-hero .title {
   max-width: 900px;
 }
-
 .home-hero .subtitle {
   max-width: 780px;
 }
-
 /* ===============================
    关于我们
 ================================ */
 .about-text p {
   margin-bottom: 16px;
 }
-
 .about-cards {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 24px;
   margin-top: 36px;
 }
-
 .about-card {
   background: #f5f5f7;
   border: 1px solid rgba(0, 0, 0, 0.06);
@@ -282,18 +291,15 @@ h4 {
   transform: translateY(-4px);
   box-shadow: 0 10px 30px rgba(0,0,0,0.08);
 }
-
 .about-card h4 {
   margin-bottom: 14px;
   color:#000;
 }
-
 .about-card p {
   font-size: 15px;
   color: #424245;
   line-height: 1.7;
 }
-
 /* ===============================
    业务板块
 ================================ */
@@ -303,7 +309,6 @@ h4 {
   grid-template-columns: repeat(2,1fr);
   gap:24px;
 }
-
 .business-detail-row {
   background: #f5f5f7;
   border: 1px solid rgba(0, 0, 0, 0.06);
@@ -315,18 +320,15 @@ h4 {
   transform: translateY(-4px);
   box-shadow: 0 10px 30px rgba(0,0,0,0.08);
 }
-
 .business-detail-row h4 {
   margin-bottom: 12px;
   color:#000;
 }
-
 .business-detail-row p {
   font-size: 15px;
   color: #424245;
   line-height: 1.7;
 }
-
 /* ===============================
    【联系我们】纯文本列表，无序号，黑色标题，无生硬分割线
 ================================ */
@@ -345,7 +347,6 @@ h4 {
   font-size:16px;
   color:#424245;
 }
-
 /* ===============================
    【管理团队】换回横向文本列表样式，不用卡片
 ================================ */
@@ -369,16 +370,14 @@ h4 {
   color:#424245;
   max-width:780px;
 }
-
 /* ===============================
    页脚（导航一行自动换行，版权+备案号）
 ================================ */
 .footer {
   background: #f5f5f7;
   padding: 56px 0 28px;
-  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  border-top: 1px solid rgba(0,0,0,0.08);
 }
-
 .footer-nav-wrap{
   padding-bottom:32px;
   border-bottom:1px solid rgba(0,0,0,0.12);
@@ -397,7 +396,6 @@ h4 {
 .footer-nav-links a:hover{
   color:#000;
 }
-
 .footer-bottom {
   display: flex;
   flex-direction: column;
@@ -405,7 +403,6 @@ h4 {
   font-size: 12px;
   color: #6e6e73;
 }
-
 /* ===============================
    响应式适配
 ================================ */
@@ -417,16 +414,13 @@ h4 {
     grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
   }
 }
-
 @media (max-width: 768px) {
   .container {
     padding: 0 24px;
   }
-
   .nav-menu {
     gap: 16px;
   }
-
   .nav-menu a {
     font-size: 13px;
   }
@@ -437,6 +431,16 @@ h4 {
 </style>
 </head>
 <body>
+<!-- 弹窗 -->
+<div class="modal-mask" id="modal">
+  <div class="modal-box">
+    <p id="modal-text"></p>
+    <a id="modal-link" href="" target="_blank" class="link-blue"></a>
+    <div class="btn-group modal-close">
+      <button class="btn btn-white" id="modal-close-btn">关闭</button>
+    </div>
+  </div>
+</div>
 
 <!-- 顶部导航 -->
 <header class="header">
@@ -456,7 +460,6 @@ h4 {
     </nav>
   </div>
 </header>
-
 <main>
   <!-- ===================== 首页 ===================== -->
   <section class="page active" id="home">
@@ -471,7 +474,6 @@ h4 {
       </div>
     </div>
   </section>
-
   <!-- ===================== 关于我们 ===================== -->
   <section class="page" id="about">
     <div class="container">
@@ -480,7 +482,6 @@ h4 {
         <h2 class="title">石头集团有限责任公司</h2>
         <p class="subtitle">以自主研发为核心，构建教育、科技、游戏、生态与视觉设计融合发展的创新体系。</p>
       </div>
-
       <div class="section-block about-text">
         <h3>集团简介</h3>
         <p>石头集团有限责任公司围绕五大领域布局。</p>
@@ -490,16 +491,13 @@ h4 {
         <p>程序、内容、科研材料、设计物料均由内部团队完成。</p>
         <p>持续推进规范化运营，强化管理标准与创新协同能力。</p>
       </div>
-
       <div class="section-block">
         <h3>发展定位</h3>
         <p class="desc">石头集团有限责任公司致力于成为一家以科技创新为驱动、以内容产出为基础、以多领域协同为特色的综合型创新企业。</p>
       </div>
-
       <div class="section-block">
         <h3>管理体系</h3>
         <p class="desc">集团建立完整标准化管理文件体系，覆盖企业运营全过程，推动持续创新与稳定发展。</p>
-
         <div class="about-cards">
           <div class="about-card">
             <h4>标准化运营</h4>
@@ -515,11 +513,9 @@ h4 {
           </div>
         </div>
       </div>
-
       <div class="section-block">
         <h3>集团能力</h3>
         <p class="desc">集团能力集中体现在自主研发能力、产品落地能力、跨领域协同能力与规范化运营能力四个方面。</p>
-
         <div class="about-cards">
           <div class="about-card">
             <h4>内容研发能力</h4>
@@ -537,7 +533,6 @@ h4 {
       </div>
     </div>
   </section>
-
   <!-- ===================== 业务板块【新版卡片，移除01 02序号】 ===================== -->
   <section class="page" id="business">
     <div class="container">
@@ -546,11 +541,9 @@ h4 {
         <h2 class="title">五大业务板块</h2>
         <p class="subtitle">覆盖文教内容、技术研发、数字娱乐、生态科研与视觉设计领域。</p>
       </div>
-
       <div class="section-block">
         <h3>业务列表</h3>
         <p class="desc">五大业务板块独立运行，同时保持战略协同，形成集团长期发展的业务底座。</p>
-
         <div class="business-detail-list">
           <div class="business-detail-row">
             <h4>教育研发</h4>
@@ -574,20 +567,17 @@ h4 {
           </div>
         </div>
       </div>
-
       <div class="section-block">
         <h3>协同机制</h3>
         <p class="desc">五大业务板块之间建立协同机制，教育内容为产品提供素材基础，科技能力为各业务提供技术支持，游戏与图文业务共同提升数字内容产出能力。</p>
       </div>
-
       <div class="section-block">
         <h3>业务目标</h3>
         <p class="desc">集团业务目标不是单一业务扩张，而是形成以自主研发为核心、以多领域协同为特色的业务生态。</p>
       </div>
     </div>
   </section>
-
-  <!-- ===================== 产品中心【卡片，去掉序号】 ===================== -->
+  <!-- ===================== 产品中心【卡片增加立即体验按钮】 ===================== -->
   <section class="page" id="products">
     <div class="container">
       <div class="section-block">
@@ -595,46 +585,48 @@ h4 {
         <h2 class="title">核心产品</h2>
         <p class="subtitle">自主研发产品矩阵，覆盖人工智能、教育、游戏等领域。</p>
       </div>
-
       <div class="section-block">
         <h3>产品列表</h3>
         <p class="desc">集团产品围绕智能应用、教育内容与数字娱乐展开，形成产品矩阵。</p>
-
         <div class="card-grid">
           <div class="card-item">
             <h4>SHITOU AI</h4>
             <p>国内版人工智能应用平台，面向集团业务与数字化场景提供智能支持。<br>价格：免费</p>
+            <button class="btn btn-black experience-btn" data-link="https://shitou-ai.pages.dev/">立即体验</button>
           </div>
           <div class="card-item">
             <h4>SHITOU AI 国际版</h4>
             <p>面向全球用户的人工智能服务平台，探索更广泛的数字智能应用场景。<br>价格：免费</p>
+            <button class="btn btn-black experience-btn" data-link="https://next.natively.dev">立即体验</button>
           </div>
           <div class="card-item">
             <h4>石头教育</h4>
             <p>全课包数字教育产品，围绕课程内容与学习体验构建教育产品体系。<br>价格：¥199</p>
+            <button class="btn btn-black experience-btn" data-soon="1">立即体验</button>
           </div>
           <div class="card-item">
             <h4>幻域征途</h4>
             <p>自主研发单机游戏作品，探索虚拟世界与数字娱乐未来。<br>价格：¥128</p>
+            <button class="btn btn-black experience-btn" data-soon="1">立即体验</button>
           </div>
           <div class="card-item">
             <h4>石头妙算</h4>
             <p>面向大众用户的多功能计算工具，覆盖普通用户日常各类计算需求。<br>价格：¥22</p>
+            <button class="btn btn-black experience-btn" data-soon="1">立即体验</button>
           </div>
           <div class="card-item">
             <h4>STA</h4>
             <p>开放世界游戏产品，打造自由探索型数字世界。<br>价格：¥649</p>
+            <button class="btn btn-black experience-btn" data-soon="1">立即体验</button>
           </div>
         </div>
       </div>
-
       <div class="section-block">
         <h3>产品定位</h3>
         <p class="desc">集团产品定位以自主研发为基础，强调产品内容、技术实现与用户体验的统一。</p>
       </div>
     </div>
   </section>
-
   <!-- ===================== 科研体系【卡片，去掉序号】 ===================== -->
   <section class="page" id="research">
     <div class="container">
@@ -643,7 +635,6 @@ h4 {
         <h2 class="title">自主科研体系</h2>
         <p class="subtitle">持续内部研发，建立标准化科研流程。</p>
       </div>
-
       <div class="section-block">
         <h3>科研要点</h3>
         <p class="desc">集团全部科研项目由内部团队独立完成，不依赖外部外包开发。</p>
@@ -668,7 +659,6 @@ h4 {
       </div>
     </div>
   </section>
-
   <!-- ===================== 管理团队【换回原来横向文本列表，不用卡片】 ===================== -->
   <section class="page" id="leadership">
     <div class="container">
@@ -677,11 +667,9 @@ h4 {
         <h2 class="title">集团管理团队</h2>
         <p class="subtitle">核心管理成员，统筹集团各业务板块运营与研发。</p>
       </div>
-
       <div class="section-block">
         <h3>核心成员</h3>
         <p class="desc">集团核心管理人员，负责战略制定、项目管理与业务落地。</p>
-
         <div class="leader-list">
           <div class="leader-item">
             <h4>董事局主席·石景逸</h4>
@@ -707,7 +695,6 @@ h4 {
       </div>
     </div>
   </section>
-
   <!-- ===================== 发展规划【卡片，去掉序号】 ===================== -->
   <section class="page" id="future">
     <div class="container">
@@ -716,7 +703,6 @@ h4 {
         <h2 class="title">集团长期发展规划</h2>
         <p class="subtitle">稳步推进各业务板块，持续夯实自主研发能力。</p>
       </div>
-
       <div class="section-block">
         <h3>规划方向</h3>
         <p class="desc">稳步推进各业务板块，持续夯实自主研发能力。</p>
@@ -745,7 +731,6 @@ h4 {
       </div>
     </div>
   </section>
-
   <!-- ===================== 联系我们【无序号，黑色标题】 ===================== -->
   <section class="page" id="contact">
     <div class="container">
@@ -754,7 +739,6 @@ h4 {
         <h2 class="title">与石头集团联系。</h2>
         <p class="subtitle">欢迎洽谈合作、项目沟通与业务咨询。</p>
       </div>
-
       <div class="section-block">
         <h3>联系方式</h3>
         <p class="desc">欢迎洽谈合作、项目沟通与业务咨询。</p>
@@ -776,7 +760,6 @@ h4 {
     </div>
   </section>
 </main>
-
 <!-- 页脚 -->
 <footer class="footer">
   <div class="container">
@@ -800,20 +783,57 @@ h4 {
 </footer>
 
 <script>
-// 页面切换逻辑
-const pages = document.querySelectorAll('.page');
-const menuLinks = document.querySelectorAll('[data-page]');
+document.addEventListener('DOMContentLoaded', function(){
+  // 页面切换逻辑
+  const pages = document.querySelectorAll('.page');
+  const menuLinks = document.querySelectorAll('[data-page]');
+  menuLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      const targetId = link.getAttribute('data-page');
+      // 清除所有激活状态
+      pages.forEach(p => p.classList.remove('active'));
+      menuLinks.forEach(l => l.classList.remove('active'));
+      // 激活目标页面
+      document.getElementById(targetId).classList.add('active');
+      document.querySelectorAll(`[data-page="${targetId}"]`).forEach(el=>el.classList.add('active'));
+      window.scrollTo({top:0,behavior:'smooth'});
+    })
+  })
 
-menuLinks.forEach(link => {
-  link.addEventListener('click', () => {
-    const targetId = link.getAttribute('data-page');
-    // 清除所有激活状态
-    pages.forEach(p => p.classList.remove('active'));
-    menuLinks.forEach(l => l.classList.remove('active'));
-    // 激活目标页面
-    document.getElementById(targetId).classList.add('active');
-    document.querySelectorAll(`[data-page="${targetId}"]`).forEach(el=>el.classList.add('active'));
-    window.scrollTo({top:0,behavior:'smooth'});
+  // 弹窗元素
+  const modal = document.getElementById('modal');
+  const modalText = document.getElementById('modal-text');
+  const modalLink = document.getElementById('modal-link');
+  const closeBtn = document.getElementById('modal-close-btn');
+
+  // 关闭弹窗
+  function closeModal(){
+    modal.classList.remove('show');
+  }
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  })
+
+  // 立即体验按钮
+  const expBtns = document.querySelectorAll('.experience-btn');
+  expBtns.forEach(btn=>{
+    btn.addEventListener('click', function(){
+      const soon = this.dataset.soon;
+      const linkUrl = this.dataset.link;
+      if(soon){
+        // 待发布产品
+        modalText.innerText = "该产品将于 2027 年 1 月 1 日正式发布，敬请期待。";
+        modalLink.style.display = "none";
+      }else{
+        // AI产品，显示蓝色可点击链接，target="_blank" 新标签页打开
+        modalText.innerText = "点击下方蓝色链接前往体验：";
+        modalLink.style.display = "block";
+        modalLink.innerText = linkUrl;
+        modalLink.href = linkUrl;
+      }
+      modal.classList.add('show');
+    })
   })
 })
 </script>
