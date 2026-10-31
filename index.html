@@ -21,8 +21,8 @@ html {
 }
 body {
   font-family: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
-  background: #ffffff;
-  color: #111111;
+  background: #121214;
+  color: #f5f5f7;
   font-size: 16px;
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
@@ -51,10 +51,10 @@ img {
   left: 0;
   width: 100%;
   z-index: 999;
-  background: rgba(255, 255, 255, 0.72);
+  background: rgba(18, 18, 20, 0.72);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 .nav {
   height: 52px;
@@ -66,7 +66,7 @@ img {
   font-size: 19px;
   font-weight: 700;
   letter-spacing: 1px;
-  color: #000000;
+  color: #ffffff;
 }
 .nav-menu {
   display: flex;
@@ -75,7 +75,7 @@ img {
 }
 .nav-menu a {
   font-size: 14px;
-  color: #111111;
+  color: #f5f5f7;
   opacity: 0.72;
   transition: opacity 0.25s ease;
   cursor: pointer;
@@ -91,6 +91,8 @@ img {
   display: none;
   padding-top: 110px;
   padding-bottom: 80px;
+  position: relative;
+  min-height: 100vh;
 }
 .page.active {
   display: block;
@@ -106,7 +108,7 @@ img {
   font-weight: 600;
   letter-spacing: 2px;
   text-transform: uppercase;
-  color: #6e6e73;
+  color: #86868b;
   margin-bottom: 16px;
 }
 .title {
@@ -114,19 +116,19 @@ img {
   font-weight: 700;
   letter-spacing: -0.02em;
   line-height: 1.1;
-  color: #000000;
+  color: #ffffff;
   margin-bottom: 22px;
 }
 .subtitle {
   font-size: clamp(19px, 1.6vw, 22px);
   font-weight: 400;
-  color: #424245;
+  color: #a1a1aa;
   line-height: 1.45;
   margin-bottom: 24px;
 }
 .desc {
   font-size: 16px;
-  color: #424245;
+  color: #a1a1aa;
   line-height: 1.75;
   max-width: 780px;
 }
@@ -135,16 +137,16 @@ h3 {
   font-weight: 600;
   margin-bottom: 16px;
   letter-spacing: -0.01em;
-  color:#000;
+  color:#fff;
 }
 h4 {
   font-size: 18px;
   font-weight: 600;
   margin-bottom: 12px;
-  color:#000;
+  color:#fff;
 }
 /* ===============================
-   黑白按钮
+   按钮
 ================================ */
 .btn-group {
   display: flex;
@@ -165,22 +167,22 @@ h4 {
   cursor: pointer;
 }
 .btn-black {
-  background: #000000;
-  color: #ffffff;
+  background: #ffffff;
+  color: #121214;
 }
 .btn-black:hover {
-  background: #222222;
+  background: #e8e8ed;
 }
 .btn-white {
-  background: #ffffff;
-  color: #000000;
-  border-color: #000000;
+  background: transparent;
+  color: #ffffff;
+  border-color: #fff;
 }
 .btn-white:hover {
-  background: #f5f5f7;
+  background: rgba(255,255,255,0.08);
 }
 /* ===============================
-   通用卡片样式
+   通用卡片
 ================================ */
 .card-grid {
   margin-top: 40px;
@@ -189,33 +191,35 @@ h4 {
   gap:24px;
 }
 .card-item {
-  background: #f5f5f7;
-  border: 1px solid rgba(0, 0, 0, 0.06);
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 24px;
   padding:32px;
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 .card-item:hover {
   transform: translateY(-4px);
-  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
 }
 .card-item h4 {
   margin-bottom: 12px;
-  color:#000;
+  color:#fff;
 }
 .card-item p {
   font-size: 15px;
-  color: #424245;
+  color: #a1a1aa;
   line-height: 1.7;
   margin-bottom:24px;
 }
 /* ===============================
-   弹窗 - Apple毛玻璃
+   弹窗
 ================================ */
 .modal-mask {
   position: fixed;
   inset: 0;
-  background: rgba(0,0,0,0.35);
+  background: rgba(0,0,0,0.55);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   display: none;
@@ -228,29 +232,29 @@ h4 {
   display:flex;
 }
 .modal-box{
-  background: rgba(255,255,255,0.82);
+  background: rgba(30,30,34,0.82);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   border-radius:24px;
   padding:32px;
   max-width:440px;
   width:100%;
-  border:1px solid rgba(0,0,0,0.08);
+  border:1px solid rgba(255,255,255,0.08);
 }
 .modal-box p{
   font-size:16px;
-  color:#1d1d1f;
+  color:#f5f5f7;
   line-height:1.6;
   margin-bottom:24px;
 }
 .modal-box a.link-blue{
-  color:#0066cc;
+  color:#5ea6ff;
   text-decoration:underline;
   font-size:16px;
   cursor:pointer;
 }
 .modal-box a.link-blue:hover{
-  color:#004499;
+  color:#84beff;
 }
 .modal-close{
   margin-top:24px;
@@ -273,6 +277,7 @@ h4 {
 ================================ */
 .about-text p {
   margin-bottom: 16px;
+  color:#a1a1aa;
 }
 .about-cards {
   display: grid;
@@ -281,23 +286,25 @@ h4 {
   margin-top: 36px;
 }
 .about-card {
-  background: #f5f5f7;
-  border: 1px solid rgba(0, 0, 0, 0.06);
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 24px;
   padding: 36px;
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 .about-card:hover{
   transform: translateY(-4px);
-  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
 }
 .about-card h4 {
   margin-bottom: 14px;
-  color:#000;
+  color:#fff;
 }
 .about-card p {
   font-size: 15px;
-  color: #424245;
+  color: #a1a1aa;
   line-height: 1.7;
 }
 /* ===============================
@@ -310,27 +317,29 @@ h4 {
   gap:24px;
 }
 .business-detail-row {
-  background: #f5f5f7;
-  border: 1px solid rgba(0, 0, 0, 0.06);
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 24px;
   padding:32px;
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 .business-detail-row:hover {
   transform: translateY(-4px);
-  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
 }
 .business-detail-row h4 {
   margin-bottom: 12px;
-  color:#000;
+  color:#fff;
 }
 .business-detail-row p {
   font-size: 15px;
-  color: #424245;
+  color: #a1a1aa;
   line-height: 1.7;
 }
 /* ===============================
-   【联系我们】纯文本列表，无序号，黑色标题，无生硬分割线
+   联系我们
 ================================ */
 .contact-list{
   margin-top:32px;
@@ -341,46 +350,46 @@ h4 {
 }
 .contact-list h4{
   margin-bottom:6px;
-  color:#000;
+  color:#fff;
 }
 .contact-list p{
   font-size:16px;
-  color:#424245;
+  color:#a1a1aa;
 }
 /* ===============================
-   【管理团队】换回横向文本列表样式，不用卡片
+   管理团队
 ================================ */
 .leader-list{
   margin-top:32px;
 }
 .leader-item{
   padding:20px 0;
-  border-bottom:1px solid rgba(0,0,0,0.08);
+  border-bottom:1px solid rgba(255,255,255,0.08);
 }
 .leader-item:last-child{
   border-bottom:none;
 }
 .leader-item h4{
   font-size:20px;
-  color:#000;
+  color:#fff;
   margin-bottom:8px;
 }
 .leader-item p{
   font-size:16px;
-  color:#424245;
+  color:#a1a1aa;
   max-width:780px;
 }
 /* ===============================
-   页脚（导航一行自动换行，版权+备案号）
+   页脚
 ================================ */
 .footer {
-  background: #f5f5f7;
+  background: rgba(255,255,255,0.04);
   padding: 56px 0 28px;
-  border-top: 1px solid rgba(0,0,0,0.08);
+  border-top: 1px solid rgba(255,255,255,0.08);
 }
 .footer-nav-wrap{
   padding-bottom:32px;
-  border-bottom:1px solid rgba(0,0,0,0.12);
+  border-bottom:1px solid rgba(255,255,255,0.12);
   margin-bottom:24px;
 }
 .footer-nav-links{
@@ -390,21 +399,227 @@ h4 {
 }
 .footer-nav-links a{
   font-size:14px;
-  color:#424245;
+  color:#a1a1aa;
   cursor:pointer;
 }
 .footer-nav-links a:hover{
-  color:#000;
+  color:#fff;
 }
 .footer-bottom {
   display: flex;
   flex-direction: column;
   gap: 8px;
   font-size: 12px;
-  color: #6e6e73;
+  color: #86868b;
 }
 /* ===============================
-   响应式适配
+   万圣节装饰样式
+================================ */
+.halloween-deco {
+  position: absolute;
+  z-index: 2;
+  pointer-events: none;
+  user-select: none;
+}
+/* 南瓜 */
+.deco-pumpkin {
+  width: 52px;
+  height: 52px;
+  background: radial-gradient(circle at 35% 30%, #ff9500, #ff6a00 60%, #d44a00);
+  border-radius: 50% 50% 46% 46%;
+  box-shadow: 0 6px 18px rgba(255, 120, 0, 0.35);
+}
+.deco-pumpkin::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 10px;
+  height: 12px;
+  background: #2f6b30;
+  border-radius: 3px;
+}
+.deco-pumpkin .eye1,
+.deco-pumpkin .eye2 {
+  position: absolute;
+  top: 16px;
+  width: 0;
+  height: 0;
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-bottom: 10px solid #121214;
+}
+.deco-pumpkin .eye1 { left: 10px; }
+.deco-pumpkin .eye2 { right: 10px; }
+.deco-pumpkin .mouth {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 22px;
+  height: 10px;
+  border-bottom: 7px solid #121214;
+  border-radius: 0 0 12px 12px;
+}
+/* 紫色帽子 */
+.deco-purple-hat {
+  width: 54px;
+  height: 52px;
+}
+.deco-purple-hat .hat-base {
+  position: absolute;
+  bottom: 4px;
+  left: 0;
+  width: 54px;
+  height: 10px;
+  background: #3a1c71;
+  border-radius: 999px;
+  box-shadow: 0 4px 12px rgba(120, 60, 200, 0.45);
+}
+.deco-purple-hat .hat-top {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 32px;
+  background: linear-gradient(160deg, #9d4edd, #6a0dad 70%, #4a148c);
+  border-radius: 50% 50% 8px 8px;
+  box-shadow: 0 6px 16px rgba(150, 60, 220, 0.5);
+}
+.deco-purple-hat .hat-buckle {
+  position: absolute;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 10px;
+  height: 10px;
+  background: #ffd60a;
+  border-radius: 3px;
+}
+/* 新版可爱幽灵 */
+.deco-ghost {
+  width: 54px;
+  height: 64px;
+}
+.deco-ghost .ghost-body {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 54px;
+  height: 52px;
+  background: radial-gradient(circle at 35% 25%, #ffffff, #f0f4ff 60%, #d9e2f5);
+  border-radius: 50% 50% 18px 18px;
+  box-shadow: 0 10px 24px rgba(255, 255, 255, 0.35);
+}
+.deco-ghost .ghost-cheek {
+  position: absolute;
+  top: 24px;
+  width: 8px;
+  height: 6px;
+  background: #ffb6c1;
+  border-radius: 50%;
+  opacity: 0.85;
+}
+.deco-ghost .ghost-cheek.left { left: 8px; }
+.deco-ghost .ghost-cheek.right { right: 8px; }
+.deco-ghost .ghost-eye1,
+.deco-ghost .ghost-eye2 {
+  position: absolute;
+  top: 18px;
+  width: 10px;
+  height: 12px;
+  background: #121214;
+  border-radius: 50%;
+}
+.deco-ghost .ghost-eye1 { left: 14px; }
+.deco-ghost .ghost-eye2 { right: 14px; }
+.deco-ghost .ghost-mouth {
+  position: absolute;
+  top: 34px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 14px;
+  height: 7px;
+  background: #121214;
+  border-radius: 0 0 14px 14px;
+}
+.deco-ghost .ghost-wave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 54px;
+  height: 14px;
+  background:
+    radial-gradient(circle at 15% 0, #ffffff 7px, transparent 8px),
+    radial-gradient(circle at 35% 0, #ffffff 9px, transparent 10px),
+    radial-gradient(circle at 55% 0, #ffffff 8px, transparent 9px),
+    radial-gradient(circle at 75% 0, #ffffff 9px, transparent 10px),
+    radial-gradient(circle at 90% 0, #ffffff 7px, transparent 8px);
+  background-size: 100% 14px;
+  background-repeat: no-repeat;
+}
+/* 骷髅头 */
+.deco-skeleton {
+  width: 52px;
+  height: 60px;
+}
+.deco-skeleton .skull-head {
+  position: absolute;
+  top: 0;
+  left: 4px;
+  width: 44px;
+  height: 38px;
+  background: radial-gradient(circle at 35% 25%, #f7f7f7, #d8d8de 70%, #b8b8c0);
+  border-radius: 50% 50% 42% 42%;
+  box-shadow: 0 6px 16px rgba(255, 255, 255, 0.2);
+}
+.deco-skeleton .skull-eye1,
+.deco-skeleton .skull-eye2 {
+  position: absolute;
+  top: 12px;
+  width: 11px;
+  height: 11px;
+  background: #121214;
+  border-radius: 50%;
+}
+.deco-skeleton .skull-eye1 { left: 8px; }
+.deco-skeleton .skull-eye2 { right: 8px; }
+.deco-skeleton .skull-nose {
+  position: absolute;
+  top: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-bottom: 7px solid #121214;
+}
+.deco-skeleton .skull-teeth {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 22px;
+  height: 8px;
+  background: #121214;
+  border-radius: 0 0 6px 6px;
+}
+.deco-skeleton .skull-teeth::before,
+.deco-skeleton .skull-teeth::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 4px;
+  height: 8px;
+  background: #f7f7f7;
+}
+.deco-skeleton .skull-teeth::before { left: 4px; }
+.deco-skeleton .skull-teeth::after { right: 4px; }
+/* ===============================
+   响应式
 ================================ */
 @media (max-width: 1200px) {
   .about-cards {
@@ -441,7 +656,6 @@ h4 {
     </div>
   </div>
 </div>
-
 <!-- 顶部导航 -->
 <header class="header">
   <div class="container">
@@ -455,310 +669,22 @@ h4 {
         <a data-page="research">科研体系</a>
         <a data-page="leadership">管理团队</a>
         <a data-page="future">发展规划</a>
+        <a data-page="activity">活动详情</a>
         <a data-page="contact">联系我们</a>
       </div>
     </nav>
   </div>
 </header>
 <main>
-  <!-- ===================== 首页 ===================== -->
-  <section class="page active" id="home">
-    <div class="container">
-      <div class="section-block home-hero">
-        <h1 class="title">以科技连接未来，<br>以创新创造价值。</h1>
-        <p class="subtitle">教育研发、科技创新、游戏开发、林木生态科研、图文制作，五大领域协同发展。</p>
-        <div class="btn-group">
-          <a class="btn btn-black" data-page="business">查看业务</a>
-          <a class="btn btn-white" data-page="contact">联系我们</a>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- ===================== 关于我们 ===================== -->
-  <section class="page" id="about">
-    <div class="container">
-      <div class="section-block">
-        <div class="label">关于我们</div>
-        <h2 class="title">石头集团有限责任公司</h2>
-        <p class="subtitle">以自主研发为核心，构建教育、科技、游戏、生态与视觉设计融合发展的创新体系。</p>
-      </div>
-      <div class="section-block about-text">
-        <h3>集团简介</h3>
-        <p>石头集团有限责任公司围绕五大领域布局。</p>
-        <p>教育研发、科技创新、游戏开发、林木生态科研、图文制作。</p>
-        <p>各板块独立运行，保持战略协同。</p>
-        <p>坚持内部自主研发模式。</p>
-        <p>程序、内容、科研材料、设计物料均由内部团队完成。</p>
-        <p>持续推进规范化运营，强化管理标准与创新协同能力。</p>
-      </div>
-      <div class="section-block">
-        <h3>发展定位</h3>
-        <p class="desc">石头集团有限责任公司致力于成为一家以科技创新为驱动、以内容产出为基础、以多领域协同为特色的综合型创新企业。</p>
-      </div>
-      <div class="section-block">
-        <h3>管理体系</h3>
-        <p class="desc">集团建立完整标准化管理文件体系，覆盖企业运营全过程，推动持续创新与稳定发展。</p>
-        <div class="about-cards">
-          <div class="about-card">
-            <h4>标准化运营</h4>
-            <p>集团建立完整标准化管理文件体系，覆盖企业运营全过程。</p>
-          </div>
-          <div class="about-card">
-            <h4>多领域协同</h4>
-            <p>五大业务板块独立运行、协同配合，形成融合发展体系。</p>
-          </div>
-          <div class="about-card">
-            <h4>内部自主研发</h4>
-            <p>从内容、程序、科研材料到设计物料，全部坚持内部自主产出。</p>
-          </div>
-        </div>
-      </div>
-      <div class="section-block">
-        <h3>集团能力</h3>
-        <p class="desc">集团能力集中体现在自主研发能力、产品落地能力、跨领域协同能力与规范化运营能力四个方面。</p>
-        <div class="about-cards">
-          <div class="about-card">
-            <h4>内容研发能力</h4>
-            <p>围绕教育内容、视觉内容、数字内容进行持续产出。</p>
-          </div>
-          <div class="about-card">
-            <h4>技术研发能力</h4>
-            <p>聚焦人工智能、软件开发与数字技术研发，推动产品智能化。</p>
-          </div>
-          <div class="about-card">
-            <h4>组织运营能力</h4>
-            <p>通过标准化管理体系，保障集团长期稳定运行。</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- ===================== 业务板块【新版卡片，移除01 02序号】 ===================== -->
-  <section class="page" id="business">
-    <div class="container">
-      <div class="section-block">
-        <div class="label">业务板块</div>
-        <h2 class="title">五大业务板块</h2>
-        <p class="subtitle">覆盖文教内容、技术研发、数字娱乐、生态科研与视觉设计领域。</p>
-      </div>
-      <div class="section-block">
-        <h3>业务列表</h3>
-        <p class="desc">五大业务板块独立运行，同时保持战略协同，形成集团长期发展的业务底座。</p>
-        <div class="business-detail-list">
-          <div class="business-detail-row">
-            <h4>教育研发</h4>
-            <p>围绕课程研发、教育内容建设，打造数字化教育产品体系。</p>
-          </div>
-          <div class="business-detail-row">
-            <h4>科技创新</h4>
-            <p>聚焦人工智能、软件开发与数字技术研发，推动技术能力沉淀。</p>
-          </div>
-          <div class="business-detail-row">
-            <h4>游戏开发</h4>
-            <p>自主研发单机游戏、开放世界游戏及相关数字娱乐产品。</p>
-          </div>
-          <div class="business-detail-row">
-            <h4>林木生态科研</h4>
-            <p>开展林木生态实验研究，探索科技与自然生态融合发展路径。</p>
-          </div>
-          <div class="business-detail-row">
-            <h4>图文制作</h4>
-            <p>提供视觉设计、数字内容制作与品牌创意服务，提升品牌表达能力。</p>
-          </div>
-        </div>
-      </div>
-      <div class="section-block">
-        <h3>协同机制</h3>
-        <p class="desc">五大业务板块之间建立协同机制，教育内容为产品提供素材基础，科技能力为各业务提供技术支持，游戏与图文业务共同提升数字内容产出能力。</p>
-      </div>
-      <div class="section-block">
-        <h3>业务目标</h3>
-        <p class="desc">集团业务目标不是单一业务扩张，而是形成以自主研发为核心、以多领域协同为特色的业务生态。</p>
-      </div>
-    </div>
-  </section>
-  <!-- ===================== 产品中心【卡片增加立即体验按钮】 ===================== -->
-  <section class="page" id="products">
-    <div class="container">
-      <div class="section-block">
-        <div class="label">产品中心</div>
-        <h2 class="title">核心产品</h2>
-        <p class="subtitle">自主研发产品矩阵，覆盖人工智能、教育、游戏等领域。</p>
-      </div>
-      <div class="section-block">
-        <h3>产品列表</h3>
-        <p class="desc">集团产品围绕智能应用、教育内容与数字娱乐展开，形成产品矩阵。</p>
-        <div class="card-grid">
-          <div class="card-item">
-            <h4>SHITOU AI</h4>
-            <p>国内版人工智能应用平台，面向集团业务与数字化场景提供智能支持。<br>价格：免费</p>
-            <button class="btn btn-black experience-btn" data-link="https://shitou-ai.pages.dev/">立即体验</button>
-          </div>
-          <div class="card-item">
-            <h4>SHITOU AI 国际版</h4>
-            <p>面向全球用户的人工智能服务平台，探索更广泛的数字智能应用场景。<br>价格：免费</p>
-            <button class="btn btn-black experience-btn" data-link="https://next.natively.dev">立即体验</button>
-          </div>
-          <div class="card-item">
-            <h4>石头教育</h4>
-            <p>全课包数字教育产品，围绕课程内容与学习体验构建教育产品体系。<br>价格：¥199</p>
-            <button class="btn btn-black experience-btn" data-soon="1">立即体验</button>
-          </div>
-          <div class="card-item">
-            <h4>幻域征途</h4>
-            <p>自主研发单机游戏作品，探索虚拟世界与数字娱乐未来。<br>价格：¥128</p>
-            <button class="btn btn-black experience-btn" data-soon="1">立即体验</button>
-          </div>
-          <div class="card-item">
-            <h4>石头妙算</h4>
-            <p>面向大众用户的多功能计算工具，覆盖普通用户日常各类计算需求。<br>价格：¥22</p>
-            <button class="btn btn-black experience-btn" data-soon="1">立即体验</button>
-          </div>
-          <div class="card-item">
-            <h4>STA</h4>
-            <p>开放世界游戏产品，打造自由探索型数字世界。<br>价格：¥649</p>
-            <button class="btn btn-black experience-btn" data-soon="1">立即体验</button>
-          </div>
-        </div>
-      </div>
-      <div class="section-block">
-        <h3>产品定位</h3>
-        <p class="desc">集团产品定位以自主研发为基础，强调产品内容、技术实现与用户体验的统一。</p>
-      </div>
-    </div>
-  </section>
-  <!-- ===================== 科研体系【卡片，去掉序号】 ===================== -->
-  <section class="page" id="research">
-    <div class="container">
-      <div class="section-block">
-        <div class="label">科研体系</div>
-        <h2 class="title">自主科研体系</h2>
-        <p class="subtitle">持续内部研发，建立标准化科研流程。</p>
-      </div>
-      <div class="section-block">
-        <h3>科研要点</h3>
-        <p class="desc">集团全部科研项目由内部团队独立完成，不依赖外部外包开发。</p>
-        <div class="card-grid">
-          <div class="card-item">
-            <h4>自主研发</h4>
-            <p>集团全部科研项目由内部团队独立完成，不依赖外部外包开发。</p>
-          </div>
-          <div class="card-item">
-            <h4>科研规范</h4>
-            <p>建立完整科研文档管理，从立项、实验、测试到落地全流程记录。</p>
-          </div>
-          <div class="card-item">
-            <h4>创新协同</h4>
-            <p>各业务板块科研成果互通，跨领域技术互相赋能。</p>
-          </div>
-          <div class="card-item">
-            <h4>科研会议机制</h4>
-            <p>定期科研评审会议，复盘项目进展，调整研发方向。</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- ===================== 管理团队【换回原来横向文本列表，不用卡片】 ===================== -->
-  <section class="page" id="leadership">
-    <div class="container">
-      <div class="section-block">
-        <div class="label">管理团队</div>
-        <h2 class="title">集团管理团队</h2>
-        <p class="subtitle">核心管理成员，统筹集团各业务板块运营与研发。</p>
-      </div>
-      <div class="section-block">
-        <h3>核心成员</h3>
-        <p class="desc">集团核心管理人员，负责战略制定、项目管理与业务落地。</p>
-        <div class="leader-list">
-          <div class="leader-item">
-            <h4>董事局主席·石景逸</h4>
-            <p>负责集团整体战略规划，统筹各业务板块协同发展。</p>
-          </div>
-          <div class="leader-item">
-            <h4>总裁·阮彩燕</h4>
-            <p>统筹集团日常经营管理，落实集团战略规划。</p>
-          </div>
-          <div class="leader-item">
-            <h4>总裁办主任·石登稳</h4>
-            <p>负责项目落地执行，推进各业务板块项目研发与交付。</p>
-          </div>
-          <div class="leader-item">
-            <h4>副总裁·石志龙</h4>
-            <p>协助总裁开展业务管理，分管部分业务板块。</p>
-          </div>
-          <div class="leader-item">
-            <h4>总务处处长·杨雪花</h4>
-            <p>负责集团行政、后勤、内部事务管理工作。</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- ===================== 发展规划【卡片，去掉序号】 ===================== -->
-  <section class="page" id="future">
-    <div class="container">
-      <div class="section-block">
-        <div class="label">发展规划</div>
-        <h2 class="title">集团长期发展规划</h2>
-        <p class="subtitle">稳步推进各业务板块，持续夯实自主研发能力。</p>
-      </div>
-      <div class="section-block">
-        <h3>规划方向</h3>
-        <p class="desc">稳步推进各业务板块，持续夯实自主研发能力。</p>
-        <div class="card-grid">
-          <div class="card-item">
-            <h4>科技方向</h4>
-            <p>持续迭代SHITOU AI，拓展智能技术在集团内部业务场景落地。</p>
-          </div>
-          <div class="card-item">
-            <h4>教育方向</h4>
-            <p>完善石头教育课程库，丰富数字化教育内容体系。</p>
-          </div>
-          <div class="card-item">
-            <h4>游戏方向</h4>
-            <p>持续开发单机与开放世界项目，打磨游戏内容与体验。</p>
-          </div>
-          <div class="card-item">
-            <h4>生态方向</h4>
-            <p>稳步推进林木生态科研项目，积累实验数据。</p>
-          </div>
-          <div class="card-item">
-            <h4>品牌方向</h4>
-            <p>统一品牌形象，持续完善官网与对外内容。</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- ===================== 联系我们【无序号，黑色标题】 ===================== -->
-  <section class="page" id="contact">
-    <div class="container">
-      <div class="section-block">
-        <div class="label">联系我们</div>
-        <h2 class="title">与石头集团联系。</h2>
-        <p class="subtitle">欢迎洽谈合作、项目沟通与业务咨询。</p>
-      </div>
-      <div class="section-block">
-        <h3>联系方式</h3>
-        <p class="desc">欢迎洽谈合作、项目沟通与业务咨询。</p>
-        <ul class="contact-list">
-          <li>
-            <h4>电话</h4>
-            <p>13992306595</p>
-          </li>
-          <li>
-            <h4>邮箱</h4>
-            <p>shijingyi3843060@outlook.com</p>
-          </li>
-          <li>
-            <h4>地址</h4>
-            <p>陕西省渭南市临渭区万科城观园</p>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </section>
+  <section class="page active" id="home"></section>
+  <section class="page" id="about"></section>
+  <section class="page" id="business"></section>
+  <section class="page" id="products"></section>
+  <section class="page" id="research"></section>
+  <section class="page" id="leadership"></section>
+  <section class="page" id="future"></section>
+  <section class="page" id="activity"></section>
+  <section class="page" id="contact"></section>
 </main>
 <!-- 页脚 -->
 <footer class="footer">
@@ -772,6 +698,7 @@ h4 {
         <a data-page="research">科研体系</a>
         <a data-page="leadership">管理团队</a>
         <a data-page="future">发展规划</a>
+        <a data-page="activity">活动详情</a>
         <a data-page="contact">联系我们</a>
       </div>
     </div>
@@ -784,49 +711,90 @@ h4 {
 
 <script>
 document.addEventListener('DOMContentLoaded', function(){
-  // 页面切换逻辑
   const pages = document.querySelectorAll('.page');
   const menuLinks = document.querySelectorAll('[data-page]');
+
+  // 装饰模板（幽灵模板同步更新，加上腮红元素）
+  const decoTemplates = {
+    pumpkin: `<div class="deco-pumpkin"><div class="eye1"></div><div class="eye2"></div><div class="mouth"></div></div>`,
+    ghost: `<div class="deco-ghost"><div class="ghost-body"><div class="ghost-cheek left"></div><div class="ghost-cheek right"></div><div class="ghost-eye1"></div><div class="ghost-eye2"></div><div class="ghost-mouth"></div></div><div class="ghost-wave"></div></div>`,
+    skeleton: `<div class="deco-skeleton"><div class="skull-head"><div class="skull-eye1"></div><div class="skull-eye2"></div><div class="skull-nose"></div><div class="skull-teeth"></div></div></div>`,
+    purplehat: `<div class="deco-purple-hat"><div class="hat-base"></div><div class="hat-top"></div><div class="hat-buckle"></div></div>`
+  };
+  const decoTypeList = Object.keys(decoTemplates);
+
+  // 缓存每个页面的装饰配置，切换页面不重新随机
+  const pageDecoCache = {};
+
+  // 生成单页随机装饰数组：top范围改成 0 ~ 160%，刚进页面顶部可视区就有装饰，往下滚动还有
+  function generateDecoSet(pageId){
+    const count = 5 + Math.floor(Math.random() * 4); // 5~8个，数量稍微加多一点
+    const list = [];
+    for(let i=0;i<count;i++){
+      const type = decoTypeList[Math.floor(Math.random() * decoTypeList.length)];
+      const leftPct = 3 + Math.random() * 90;
+      const topPct = 0 + Math.random() * 160; // ✅ 重点：0开始，顶部可视区域就会出现装饰
+      const rotate = -30 + Math.random() * 60;
+      list.push({type, leftPct, topPct, rotate});
+    }
+    return list;
+  }
+
+  // 渲染页面装饰
+  function renderPageDeco(pageId){
+    const pageEl = document.getElementById(pageId);
+    // 清空旧装饰
+    pageEl.querySelectorAll('.halloween-deco').forEach(el=>el.remove());
+    // 拿缓存，没有就新建一套
+    if(!pageDecoCache[pageId]){
+      pageDecoCache[pageId] = generateDecoSet(pageId);
+    }
+    const decoList = pageDecoCache[pageId];
+    decoList.forEach(item=>{
+      const wrap = document.createElement('div');
+      wrap.className = 'halloween-deco';
+      wrap.style.left = `${item.leftPct}%`;
+      wrap.style.top = `${item.topPct}%`;
+      wrap.style.transform = `rotate(${item.rotate.toFixed(1)}deg)`;
+      wrap.innerHTML = decoTemplates[item.type];
+      pageEl.appendChild(wrap);
+    })
+  }
+
+  // 页面切换
   menuLinks.forEach(link => {
     link.addEventListener('click', () => {
       const targetId = link.getAttribute('data-page');
-      // 清除所有激活状态
       pages.forEach(p => p.classList.remove('active'));
       menuLinks.forEach(l => l.classList.remove('active'));
-      // 激活目标页面
       document.getElementById(targetId).classList.add('active');
       document.querySelectorAll(`[data-page="${targetId}"]`).forEach(el=>el.classList.add('active'));
+      renderPageDeco(targetId);
       window.scrollTo({top:0,behavior:'smooth'});
     })
   })
 
-  // 弹窗元素
+  // 初始加载首页装饰
+  renderPageDeco('home');
+
+  // ========== 弹窗逻辑 ==========
   const modal = document.getElementById('modal');
   const modalText = document.getElementById('modal-text');
   const modalLink = document.getElementById('modal-link');
   const closeBtn = document.getElementById('modal-close-btn');
-
-  // 关闭弹窗
-  function closeModal(){
-    modal.classList.remove('show');
-  }
+  function closeModal(){ modal.classList.remove('show'); }
   closeBtn.addEventListener('click', closeModal);
-  modal.addEventListener('click', function(e){
-    if(e.target === modal) closeModal();
-  })
+  modal.addEventListener('click', e=>{ if(e.target === modal) closeModal(); })
 
-  // 立即体验按钮
   const expBtns = document.querySelectorAll('.experience-btn');
   expBtns.forEach(btn=>{
     btn.addEventListener('click', function(){
       const soon = this.dataset.soon;
       const linkUrl = this.dataset.link;
       if(soon){
-        // 待发布产品
         modalText.innerText = "该产品将于 2027 年 1 月 1 日正式发布，敬请期待。";
         modalLink.style.display = "none";
       }else{
-        // AI产品，显示蓝色可点击链接，target="_blank" 新标签页打开
         modalText.innerText = "点击下方蓝色链接前往体验：";
         modalLink.style.display = "block";
         modalLink.innerText = linkUrl;
@@ -835,6 +803,343 @@ document.addEventListener('DOMContentLoaded', function(){
       modal.classList.add('show');
     })
   })
+})
+</script>
+<script>
+// 页面主体内容，分离出来注入，上面只负责装饰和切换
+const pageContent = {
+home:`
+<div class="container">
+  <div class="section-block home-hero">
+    <h1 class="title">以科技连接未来，<br>以创新创造价值。</h1>
+    <p class="subtitle">教育研发、科技创新、游戏开发、林木生态科研、图文制作，五大领域协同发展。</p>
+    <div class="btn-group">
+      <a class="btn btn-black" data-page="business">查看业务</a>
+      <a class="btn btn-white" data-page="contact">联系我们</a>
+    </div>
+  </div>
+</div>
+`,
+about:`
+<div class="container">
+  <div class="section-block">
+    <div class="label">关于我们</div>
+    <h2 class="title">石头集团有限责任公司</h2>
+    <p class="subtitle">以自主研发为核心，构建教育、科技、游戏、生态与视觉设计融合发展的创新体系。</p>
+  </div>
+  <div class="section-block about-text">
+    <h3>集团简介</h3>
+    <p>石头集团有限责任公司围绕五大领域布局。</p>
+    <p>教育研发、科技创新、游戏开发、林木生态科研、图文制作。</p>
+    <p>各板块独立运行，保持战略协同。</p>
+    <p>坚持内部自主研发模式。</p>
+    <p>程序、内容、科研材料、设计物料均由内部团队完成。</p>
+    <p>持续推进规范化运营，强化管理标准与创新协同能力。</p>
+  </div>
+  <div class="section-block">
+    <h3>发展定位</h3>
+    <p class="desc">石头集团有限责任公司致力于成为一家以科技创新为驱动、以内容产出为基础、以多领域协同为特色的综合型创新企业。</p>
+  </div>
+  <div class="section-block">
+    <h3>管理体系</h3>
+    <p class="desc">集团建立完整标准化管理文件体系，覆盖企业运营全过程，推动持续创新与稳定发展。</p>
+    <div class="about-cards">
+      <div class="about-card">
+        <h4>标准化运营</h4>
+        <p>集团建立完整标准化管理文件体系，覆盖企业运营全过程。</p>
+      </div>
+      <div class="about-card">
+        <h4>多领域协同</h4>
+        <p>五大业务板块独立运行、协同配合，形成融合发展体系。</p>
+      </div>
+      <div class="about-card">
+        <h4>内部自主研发</h4>
+        <p>从内容、程序、科研材料到设计物料，全部坚持内部自主产出。</p>
+      </div>
+    </div>
+  </div>
+  <div class="section-block">
+    <h3>集团能力</h3>
+    <p class="desc">集团能力集中体现在自主研发能力、产品落地能力、跨领域协同能力与规范化运营能力四个方面。</p>
+    <div class="about-cards">
+      <div class="about-card">
+        <h4>内容研发能力</h4>
+        <p>围绕教育内容、视觉内容、数字内容进行持续产出。</p>
+      </div>
+      <div class="about-card">
+        <h4>技术研发能力</h4>
+        <p>聚焦人工智能、软件开发与数字技术研发，推动产品智能化。</p>
+      </div>
+      <div class="about-card">
+        <h4>组织运营能力</h4>
+        <p>通过标准化管理体系，保障集团长期稳定运行。</p>
+      </div>
+    </div>
+  </div>
+</div>
+`,
+business:`
+<div class="container">
+  <div class="section-block">
+    <div class="label">业务板块</div>
+    <h2 class="title">五大业务板块</h2>
+    <p class="subtitle">覆盖文教内容、技术研发、数字娱乐、生态科研与视觉设计领域。</p>
+  </div>
+  <div class="section-block">
+    <h3>业务列表</h3>
+    <p class="desc">五大业务板块独立运行，同时保持战略协同，形成集团长期发展的业务底座。</p>
+    <div class="business-detail-list">
+      <div class="business-detail-row">
+        <h4>教育研发</h4>
+        <p>围绕课程研发、教育内容建设，打造数字化教育产品体系。</p>
+      </div>
+      <div class="business-detail-row">
+        <h4>科技创新</h4>
+        <p>聚焦人工智能、软件开发与数字技术研发，推动技术能力沉淀。</p>
+      </div>
+      <div class="business-detail-row">
+        <h4>游戏开发</h4>
+        <p>自主研发单机游戏、开放世界游戏及相关数字娱乐产品。</p>
+      </div>
+      <div class="business-detail-row">
+        <h4>林木生态科研</h4>
+        <p>开展林木生态实验研究，探索科技与自然生态融合发展路径。</p>
+      </div>
+      <div class="business-detail-row">
+        <h4>图文制作</h4>
+        <p>提供视觉设计、数字内容制作与品牌创意服务，提升品牌表达能力。</p>
+      </div>
+    </div>
+  </div>
+  <div class="section-block">
+    <h3>协同机制</h3>
+    <p class="desc">五大业务板块之间建立协同机制，教育内容为产品提供素材基础，科技能力为各业务提供技术支持，游戏与图文业务共同提升数字内容产出能力。</p>
+  </div>
+  <div class="section-block">
+    <h3>业务目标</h3>
+    <p class="desc">集团业务目标不是单一业务扩张，而是形成以自主研发为核心、以多领域协同为特色的业务生态。</p>
+  </div>
+</div>
+`,
+products:`
+<div class="container">
+  <div class="section-block">
+    <div class="label">产品中心</div>
+    <h2 class="title">核心产品</h2>
+    <p class="subtitle">自主研发产品矩阵，覆盖人工智能、教育、游戏等领域。</p>
+  </div>
+  <div class="section-block">
+    <h3>产品列表</h3>
+    <p class="desc">集团产品围绕智能应用、教育内容与数字娱乐展开，形成产品矩阵。</p>
+    <div class="card-grid">
+      <div class="card-item">
+        <h4>SHITOU AI</h4>
+        <p>国内版人工智能应用平台，面向集团业务与数字化场景提供智能支持。<br>价格：免费</p>
+        <button class="btn btn-black experience-btn" data-link="https://shitou-ai.pages.dev/">立即体验</button>
+      </div>
+      <div class="card-item">
+        <h4>SHITOU AI 国际版</h4>
+        <p>面向全球用户的人工智能服务平台，探索更广泛的数字智能应用场景。<br>价格：免费</p>
+        <button class="btn btn-black experience-btn" data-link="https://next.natively.dev">立即体验</button>
+      </div>
+      <div class="card-item">
+        <h4>石头教育</h4>
+        <p>全课包数字教育产品，围绕课程内容与学习体验构建教育产品体系。<br>价格：¥199</p>
+        <button class="btn btn-black experience-btn" data-soon="1">立即体验</button>
+      </div>
+      <div class="card-item">
+        <h4>幻域征途</h4>
+        <p>自主研发单机游戏作品，探索虚拟世界与数字娱乐未来。<br>价格：¥128</p>
+        <button class="btn btn-black experience-btn" data-soon="1">立即体验</button>
+      </div>
+      <div class="card-item">
+        <h4>石头妙算</h4>
+        <p>面向大众用户的多功能计算工具，覆盖普通用户日常各类计算需求。<br>价格：¥22</p>
+        <button class="btn btn-black experience-btn" data-soon="1">立即体验</button>
+      </div>
+      <div class="card-item">
+        <h4>STA</h4>
+        <p>开放世界游戏产品，打造自由探索型数字世界。<br>价格：¥649</p>
+        <button class="btn btn-black experience-btn" data-soon="1">立即体验</button>
+      </div>
+    </div>
+  </div>
+  <div class="section-block">
+    <h3>产品定位</h3>
+    <p class="desc">集团产品定位以自主研发为基础，强调产品内容、技术实现与用户体验的统一。</p>
+  </div>
+</div>
+`,
+research:`
+<div class="container">
+  <div class="section-block">
+    <div class="label">科研体系</div>
+    <h2 class="title">自主科研体系</h2>
+    <p class="subtitle">持续内部研发，建立标准化科研流程。</p>
+  </div>
+  <div class="section-block">
+    <h3>科研要点</h3>
+    <p class="desc">集团全部科研项目由内部团队独立完成，不依赖外部外包开发。</p>
+    <div class="card-grid">
+      <div class="card-item">
+        <h4>自主研发</h4>
+        <p>集团全部科研项目由内部团队独立完成，不依赖外部外包开发。</p>
+      </div>
+      <div class="card-item">
+        <h4>科研规范</h4>
+        <p>建立完整科研文档管理，从立项、实验、测试到落地全流程记录。</p>
+      </div>
+      <div class="card-item">
+        <h4>创新协同</h4>
+        <p>各业务板块科研成果互通，跨领域技术互相赋能。</p>
+      </div>
+      <div class="card-item">
+        <h4>科研会议机制</h4>
+        <p>定期科研评审会议，复盘项目进展，调整研发方向。</p>
+      </div>
+    </div>
+  </div>
+</div>
+`,
+leadership:`
+<div class="container">
+  <div class="section-block">
+    <div class="label">管理团队</div>
+    <h2 class="title">集团管理团队</h2>
+    <p class="subtitle">核心管理成员，统筹集团各业务板块运营与研发。</p>
+  </div>
+  <div class="section-block">
+    <h3>核心成员</h3>
+    <p class="desc">集团核心管理人员，负责战略制定、项目管理与业务落地。</p>
+    <div class="leader-list">
+      <div class="leader-item">
+        <h4>董事局主席·石景逸</h4>
+        <p>负责集团整体战略规划，统筹各业务板块协同发展。</p>
+      </div>
+      <div class="leader-item">
+        <h4>总裁·阮彩燕</h4>
+        <p>统筹集团日常经营管理，落实集团战略规划。</p>
+      </div>
+      <div class="leader-item">
+        <h4>总裁办主任·石登稳</h4>
+        <p>负责项目落地执行，推进各业务板块项目研发与交付。</p>
+      </div>
+      <div class="leader-item">
+        <h4>副总裁·石志龙</h4>
+        <p>协助总裁开展业务管理，分管部分业务板块。</p>
+      </div>
+      <div class="leader-item">
+        <h4>总务处处长·杨雪花</h4>
+        <p>负责集团行政、后勤、内部事务管理工作。</p>
+      </div>
+    </div>
+  </div>
+</div>
+`,
+future:`
+<div class="container">
+  <div class="section-block">
+    <div class="label">发展规划</div>
+    <h2 class="title">集团长期发展规划</h2>
+    <p class="subtitle">稳步推进各业务板块，持续夯实自主研发能力。</p>
+  </div>
+  <div class="section-block">
+    <h3>规划方向</h3>
+    <p class="desc">稳步推进各业务板块，持续夯实自主研发能力。</p>
+    <div class="card-grid">
+      <div class="card-item">
+        <h4>科技方向</h4>
+        <p>持续迭代SHITOU AI，拓展智能技术在集团内部业务场景落地。</p>
+      </div>
+      <div class="card-item">
+        <h4>教育方向</h4>
+        <p>完善石头教育课程库，丰富数字化教育内容体系。</p>
+      </div>
+      <div class="card-item">
+        <h4>游戏方向</h4>
+        <p>持续开发单机与开放世界项目，打磨游戏内容与体验。</p>
+      </div>
+      <div class="card-item">
+        <h4>生态方向</h4>
+        <p>稳步推进林木生态科研项目，积累实验数据。</p>
+      </div>
+      <div class="card-item">
+        <h4>品牌方向</h4>
+        <p>统一品牌形象，持续完善官网与对外内容。</p>
+      </div>
+    </div>
+  </div>
+</div>
+`,
+activity:`
+<div class="container">
+  <div class="section-block">
+    <div class="label">活动详情</div>
+    <h2 class="title">万圣节专场活动</h2>
+    <p class="subtitle">石头集团万圣节主题专场，趣味限定活动来袭！</p>
+  </div>
+  <div class="section-block">
+    <h3>活动介绍</h3>
+    <p class="desc">万圣节降临，石头集团开启万圣节专场主题活动。南瓜、幽灵、巫师帽、骷髅点缀全站，氛围感拉满，邀你一起感受奇妙万圣之夜。</p>
+  </div>
+  <div class="section-block">
+    <h3>活动时间</h3>
+    <p class="desc">2026年10月31日 — 2026年11月12日</p>
+  </div>
+  <div class="section-block">
+    <h3>活动内容</h3>
+    <div class="card-grid">
+      <div class="card-item">
+        <h4>全站万圣装扮</h4>
+        <p>网站全部页面随机出现南瓜、可爱幽灵、巫师帽、骷髅装饰，进入页面第一眼就能看见万圣元素。</p>
+      </div>
+      <div class="card-item">
+        <h4>限定视觉主题</h4>
+        <p>暗黑底色搭配万圣节卡通元素，简约又充满节日氛围，适配电脑与手机端。</p>
+      </div>
+      <div class="card-item">
+        <h4>互动彩蛋</h4>
+        <p>浏览各个页面寻找散落的万圣小装饰，每一个页面装饰位置都是独立随机缓存。</p>
+      </div>
+    </div>
+  </div>
+  <div class="section-block">
+    <h3>活动须知</h3>
+    <p class="desc">本活动为石头集团线上主题展示活动，无付费参与项目，所有装饰仅作为节日视觉效果。活动结束后，万圣节装饰将统一下线。</p>
+  </div>
+</div>
+`,
+contact:`
+<div class="container">
+  <div class="section-block">
+    <div class="label">联系我们</div>
+    <h2 class="title">与石头集团联系。</h2>
+    <p class="subtitle">欢迎洽谈合作、项目沟通与业务咨询。</p>
+  </div>
+  <div class="section-block">
+    <h3>联系方式</h3>
+    <p class="desc">欢迎洽谈合作、项目沟通与业务咨询。</p>
+    <ul class="contact-list">
+      <li>
+        <h4>电话</h4>
+        <p>13992306595</p>
+      </li>
+      <li>
+        <h4>邮箱</h4>
+        <p>shijingyi3843060@outlook.com</p>
+      </li>
+      <li>
+        <h4>地址</h4>
+        <p>陕西省渭南市临渭区万科城观园</p>
+      </li>
+    </ul>
+  </div>
+</div>
+`
+};
+// 把内容注入页面
+Object.keys(pageContent).forEach(id=>{
+  document.getElementById(id).innerHTML = pageContent[id];
 })
 </script>
 </body>
